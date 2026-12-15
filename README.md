@@ -158,8 +158,8 @@ MycoGAP was used to construct the
 The associated resources are:
 
 - [Human Gut Mycobiome Atlas analysis code](https://github.com/WeStrainGroup/Fungi_Atlas)
-- [Human Gut Mycobiome Atlas website](https://zheng.lab.westlake.edu.cn/Resource/Resource_GlobalFungi.htm)
-- [Human Gut Mycobiome Atlas data](https://zenodo.org/records/21100545)
+- [Human Gut Mycobiome Atlas website](https://hugmycoa.lab.westlake.edu.cn/)
+- [Human Gut Mycobiome Atlas data](https://zenodo.org/records/25019262)
 - [Human Gut Mycobiome Atlas R package](https://github.com/WeStrainGroup/HuGMycoA)
 
 ## Citation
